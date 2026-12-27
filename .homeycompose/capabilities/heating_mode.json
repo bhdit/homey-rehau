@@ -1,0 +1,3 @@
+{ "type": "enum", "title": { "en": "Mode" }, "getable": true, "setable": true, "uiComponent": "picker", "icon": "/assets/icons/mode.svg",
+  "values": [ { "id": "normal", "title": { "en": "Normal" } }, { "id": "reduced", "title": { "en": "Reduced" } },
+    { "id": "program", "title": { "en": "Schedule" } }, { "id": "standby", "title": { "en": "Standby" } } ] }

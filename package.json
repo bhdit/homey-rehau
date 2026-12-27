@@ -1,0 +1,1 @@
+{ "name": "com.bhdit.rehau", "version": "1.0.0", "private": true, "description": "Homey app: Rehau Nea Smart 2.0 rooms through the bridge on mini", "main": "app.js", "scripts": { "test": "node --test test/" } }

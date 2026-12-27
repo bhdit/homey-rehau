@@ -1,0 +1,4 @@
+{ "title": { "en": "Set the whole home" }, "titleFormatted": { "en": "Set the whole home to [[level]]" },
+  "hint": { "en": "Changes all rooms at once on the Rehau box, for example Reduced when nobody is home." },
+  "args": [ { "type": "dropdown", "name": "level", "title": { "en": "Level" }, "values": [ { "id": "normal", "title": { "en": "Normal" } },
+      { "id": "reduced", "title": { "en": "Reduced" } }, { "id": "auto", "title": { "en": "Schedule" } }, { "id": "standby", "title": { "en": "Standby" } } ] } ] }
